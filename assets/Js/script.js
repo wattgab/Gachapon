@@ -120,4 +120,11 @@ let getLegendary = (packed)=>{
 }
 
 
-document.addEventListener("click",()=>boosterOpen())
+const boutonBurger = document.querySelector("#bouton-burger");
+const menuPrincipal = document.querySelector("#menu-principal");
+
+boutonBurger.addEventListener("click", () => {
+    const ouvert = menuPrincipal.classList.toggle("ouvert");
+    boutonBurger.setAttribute("aria-expanded", ouvert);
+    boutonBurger.setAttribute("aria-label", ouvert ? "Fermer le menu" : "Ouvrir le menu");
+});
