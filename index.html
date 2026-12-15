@@ -7,38 +7,40 @@
     <link rel="stylesheet" href="assets/css/style.css" />
     <script src="assets/js/script.js" defer></script>
     <title>GachaPon</title>
-    
+
 </head>
 
 <body>
     <header>
-        <img src="assets/">
-        <h1>Titre du jeu</h1>
+        <img src="assets/img/Logo.png" alt="Logo" class="logo-header">
+        <p class="titre-jeu">Quack</p>
         <nav>
             <ul>
-                <li><a href="">Accueil</a></li>
-                <li><a href="">Collection</a></li>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="collection.html">Collection</a></li>
             </ul>
+            <div class="jetons-coins">
+                <p class="nombre-jetons"></p>
+                <img src="assets/img/cf8a6416-c161-4e0f-8311-71ec262e0e6b.png" alt="Jetons">
+            </div>
         </nav>
     </header>
     <main>
         <h1>Ouvrir un paquet</h1>
-        <div class="booster"></div>
-        <p>Booster disponible: </p>
-        <p id="nb-booster"></p>
-        <p>Prochain paquet gratuit dans: </p>
-        <p id="minute" class="constvalue"></p>
-        <p id="seconde" class="constvalue"></p>
-        <button>Ouvrir</button>
-        <div>
-            <p>42/300</p>
-            <p>Booster disponible</p>
+        <img src="assets/" alt="Image du booster">
+        <p class="texte-timer">
+            Prochain paquet gratuit dans
+            <span id="minute"></span>:<span id="seconde"></span>
+        </p>
+        <button class="bouton-ouvrir">Ouvrir</button>
+        <div class="cadre-booster-dispo">
+            <p class="ligne-booster-dispo"><span class="nb-booster-dispo"></span>/5</p>
+            <p>Boosters disponibles</p>
         </div>
-    </main>
     </main>
     <footer>
         <div class="footer-haut">
-            <img class="logo-footer" src="" alt="logo">
+            <img class="logo-footer" src="assets/img/Logo.png" alt="logo">
             <p>Protection des données</p>
             <p>Gestion des cookies</p>
             <p>Contact</p>
