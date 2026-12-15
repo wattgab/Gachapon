@@ -100,4 +100,4 @@ let getLegendary = (packed)=>{
 }
 
 
-document.querySelector("button").addEventListener("click",()=>boosterOpen())
+document.addEventListener("click",()=>boosterOpen())
