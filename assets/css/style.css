@@ -1,0 +1,48 @@
+:root {
+/* Fonds */
+  --fond-centre: #10253d;      /* centre du dégradé radial */
+  --fond-bord: #0d1b2a;        /* bord du dégradé radial */
+  --fond-bandeau: #1b263b;     /* header et footer */
+  --fond-encart: #415a7733;    /* encart « Cartes découvertes » */
+  --bleu-gris: #415a77;        /* bouton burger, ligne du footer */
+
+/* Textes */
+    --texte: #ffffff;
+    --texte-footer: #8ba0bb;
+    --or: #d99a2b; 
+}
+
+* {
+    padding: 0%;
+    margin: 0%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    color: var(--texte);
+    background: radial-gradient(var(--fond-centre), var(--fond-bord));
+    text-align: center;
+    align-items: center;
+    padding: 10px;
+    gap: 20px;
+}
+
+h1 {
+    color: var(--or);
+}
+.cadre-booster-dispo {
+    width: 150px;
+    background-color: rgba(65, 90, 119, 0.2) ;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+.ligne-booster-dispo {
+    color: var(--or);
+}
