@@ -2,12 +2,12 @@
 // rajouter carte en copian le modele
 
 let cardList = [
-    {"name":"classique","rarity":"common","link":"href","family":"famille"},
-    {"name":"vert","rarity":"common","link":"href","family":"famille"},
-    {"name":"bleu","rarity":"common","link":"href","family":"famille"},
-    {"name":"casque","rarity":"rare","link":"href","family":"famille"},
-    {"name":"cool","rarity":"epic","link":"href","family":"famille"},
-    {"name":"orgeuil","rarity":"legendary","link":"href","family":"famille"}
+    {"name":"classique","rarity":"common","link":"canard-diabolique.png","family":"famille"},
+    {"name":"vert","rarity":"common","link":"canard-diabolique.png","family":"famille"},
+    {"name":"bleu","rarity":"common","link":"canard-diabolique.png","family":"famille"},
+    {"name":"casque","rarity":"rare","link":"canard-diabolique.png","family":"famille"},
+    {"name":"cool","rarity":"epic","link":"canard-fantome.png","family":"famille"},
+    {"name":"orgeuil","rarity":"legendary","link":"canard-diabolique.png","family":"famille"}
 ];
 
 // variables des raretée et met les cartes dedans
@@ -21,6 +21,17 @@ cardList.forEach(element => {
     else if(element.rarity==="rare"){rareCards.push(element)}
     else if(element.rarity==="epic"){epicCards.push(element)}
     else if(element.rarity==="legendary"){legendaryCards.push(element)}
+});
+
+let famille = new Array;
+let afd = new Array;
+let ares = new Array;
+let fzs = new Array;
+cardList.forEach(element => {
+    if(element.family==="famille"){famille.push(element)}
+    else if(element.family==="aea"){afd.push(element)}
+    else if(element.family==="ds"){ares.push(element)}
+    else if(element.family==="ls"){fzs.push(element)}
 });
 
 /**
@@ -38,9 +49,14 @@ let boosterOpen = ()=>{
     }
     pack = sort(pack)
     addToCollection(pack)
+    collection = sort(collection)
+    window.localStorage.setItem("collection",JSON.stringify(collection))
+collection = JSON.parse(window.localStorage.getItem("collection"))
+    
 }
-
-const collection = [];
+let collection=[];
+if(window.localStorage.getItem("collection")){collection =JSON.parse(window.localStorage.getItem("collection"))}
+else {collection = []}
 
 
 /**
@@ -50,7 +66,7 @@ const collection = [];
 let addToCollection = (newcards)=>{
     newcards.forEach(x=>{
         if (collection.find(y=>y.name===x.name)){collection.find(y=>y.name===x.name).nbr+=1}
-        else{collection.push({"name":x.name,"nbr":1})}
+        else{collection.push({"name":x.name,"rarity":x.rarity,"link":x.link,"family":x.family,"nbr":1})}
     })
 }
 
