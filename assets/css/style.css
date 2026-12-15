@@ -1,15 +1,20 @@
 :root {
-/* Fonds */
-  --fond-centre: #10253d;      /* centre du dégradé radial */
-  --fond-bord: #0d1b2a;        /* bord du dégradé radial */
-  --fond-bandeau: #1b263b;     /* header et footer */
-  --fond-encart: #415a7733;    /* encart « Cartes découvertes » */
-  --bleu-gris: #415a77;        /* bouton burger, ligne du footer */
+    /* Fonds */
+    --fond-centre: #10253d;
+    /* centre du dégradé radial */
+    --fond-bord: #0d1b2a;
+    /* bord du dégradé radial */
+    --fond-bandeau: #1b263b;
+    /* header et footer */
+    --fond-encart: #415a7733;
+    /* encart « Cartes découvertes » */
+    --bleu-gris: #415a77;
+    /* bouton burger, ligne du footer */
 
-/* Textes */
+    /* Textes */
     --texte: #ffffff;
     --texte-footer: #8ba0bb;
-    --or: #d99a2b; 
+    --or: #d99a2b;
 }
 
 * {
@@ -36,9 +41,10 @@ main {
 h1 {
     color: var(--or);
 }
+
 .cadre-booster-dispo {
     width: 150px;
-    background-color: rgba(65, 90, 119, 0.2) ;
+    background-color: rgba(65, 90, 119, 0.2);
     padding: 10px;
     border-radius: 15px;
 }
