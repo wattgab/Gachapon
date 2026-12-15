@@ -34,6 +34,8 @@ cardList.forEach(element => {
     else if(element.family==="ls"){fzs.push(element)}
 });
 
+let canOpenBooster = 1;
+
 /**
 *ouvre un booster et renvoie 5 cartes aléatoire
 * @param {*}
@@ -51,9 +53,11 @@ let boosterOpen = ()=>{
     addToCollection(pack)
     collection = sort(collection)
     window.localStorage.setItem("collection",JSON.stringify(collection))
-collection = JSON.parse(window.localStorage.getItem("collection"))
-    
+    collection = JSON.parse(window.localStorage.getItem("collection"))
+    return pack
 }
+
+
 let collection=[];
 if(window.localStorage.getItem("collection")){collection =JSON.parse(window.localStorage.getItem("collection"))}
 else {collection = []}
