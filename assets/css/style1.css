@@ -99,7 +99,7 @@ nav {
     gap: 16px;
     position: absolute;
     top: 100%;
-    left: 0;
+    right: 0;
     margin: 0;
     padding: 16px;
     list-style: none;
@@ -133,6 +133,12 @@ nav {
     width: 13%;
     height: 13%;
     object-fit: cover;
+}
+
+li a {
+    text-decoration: none;
+    color: white;
+    font-size: 1em;
 }
 
 /* Ordinateur */
@@ -177,8 +183,6 @@ nav {
     }
 
     li a {
-        text-decoration: none;
-        color: white;
         font-size: 1.5em;
     }
 }
