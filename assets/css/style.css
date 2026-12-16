@@ -399,6 +399,10 @@ footer {
     gap: 20px;
 }
 
+.logo-footer {
+    width: 25%;
+}
+
 @media screen and (min-width:768px) {
     .footer-haut {
         flex-direction: row;
