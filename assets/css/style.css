@@ -236,5 +236,45 @@ h1 {
     .img-booster:hover {               
         transform: scale(1.1);
         transition: 100ms;
+footer {
+    background-color: var(--fond-bandeau);
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    padding-top: 40px;
+    color: var(--texte-footer);
+    font-size: 1.1em;
+}
+
+.footer-haut {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+    padding-bottom: 40px;
+    border-bottom: solid 2px var(--texte-footer);
+}
+
+.footer-bas {
+    padding-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+@media screen and (min-width:768px) {
+    .footer-haut {
+        flex-direction: row;
+        gap: 0;
+        justify-content: space-around;
+    }
+
+    .logo-footer {
+        width: 6%;
+    }
+
+    .footer-bas {
+        flex-direction: row;
+        justify-content: space-between;
     }
 }
