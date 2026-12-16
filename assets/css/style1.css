@@ -188,9 +188,10 @@ nav {
 main {
     display: flex;
     flex-direction: column;
+    text-align: left;
     color: var(--texte);
     background: radial-gradient(var(--fond-centre), var(--fond-bord));
-    padding: 80px;
+    padding-top: 20px;
     gap: 20px;
 }
 
@@ -199,8 +200,9 @@ h1 {
 }
 
 .card-cartedispo {
-    width: 150px;
-    padding: 15px;
+    width: 350px;
+    padding: 25px;
+    margin: auto;
     background: linear-gradient(135deg, rgba(255, 255, 255, 0.10), rgba(255, 255, 255, 0.03));
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
@@ -219,33 +221,51 @@ h1 {
 
 .Bibliotheque-card {
     display: flex;
-    flex-direction: column;
+    flex-wrap: wrap;
     gap: 40px;
+    text-align: left;
 }
 
 .famille {
     display: flex;
     flex-direction: column;
-    gap: 30px;
+    gap: 15px;
+    padding: 15px;
 }
 
-.les-cartes-halloween {
+.les-cartes {
     display: flex;
+    flex-wrap: wrap;
     gap: 30px;
 }
 
-.ligne-booster-dispo {
-    color: var(--or);
+img {
+    width: 46%;
 }
 
 @media screen and (min-width: 768px) {
-    .img-booster {
-        width: 30vw;
+    .Bibliotheque-card {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        gap: 40px;
+        text-align: left;
+    }
+    .famille {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
     }
 
-    .img-booster:hover {
-        transform: scale(1.1);
-        transition: 100ms;
+    .les-cartes {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    img {
+        width: 200px;
     }
 }
 
