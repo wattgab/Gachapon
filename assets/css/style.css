@@ -210,3 +210,29 @@ h1 {
 .ligne-booster-dispo {
     color: var(--or);
 }
+
+footer {
+    background-color: var(--fond-bandeau);
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    padding-top: 40px;
+    color: var(--texte-footer);
+    font-size: 1.3em;
+}
+
+.footer-haut {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+    padding-bottom: 40px;
+    border-bottom: solid 2px var(--texte-footer);
+}
+
+.footer-bas {
+    padding-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
