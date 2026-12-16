@@ -99,7 +99,7 @@ nav {
     gap: 16px;
     position: absolute;
     top: 100%;
-    left: 0;
+    right: 0;
     margin: 0;
     padding: 16px;
     list-style: none;
@@ -133,6 +133,12 @@ nav {
     width: 13%;
     height: 13%;
     object-fit: cover;
+}
+
+li a {
+    text-decoration: none;
+    color: white;
+    font-size: 1em;
 }
 
 /* Ordinateur */
@@ -177,8 +183,6 @@ nav {
     }
 
     li a {
-        text-decoration: none;
-        color: white;
         font-size: 1.5em;
     }
 }
@@ -199,6 +203,10 @@ h1 {
     color: var(--or);
 }
 
+h2 {
+    margin-bottom: 5px;
+}
+
 .card-cartedispo {
     width: 350px;
     padding: 25px;
@@ -214,9 +222,14 @@ h1 {
     text-align: left;
 }
 
+.card-cartedispo p:first-child {
+    font-size: 1.3em;
+}
+
 .ligne-cartes-debloquee {
     color: var(--or);
     font-size: 2rem;
+    font-weight: 800;
 }
 
 .Bibliotheque-card {
@@ -239,6 +252,10 @@ h1 {
     gap: 30px;
 }
 
+.les-cartes img:hover {
+    scale: 1.1;
+}
+
 img {
     width: 46%;
 }
@@ -247,6 +264,7 @@ img {
     .card-cartedispo {
         margin-left: 30px;
     }
+
     .Bibliotheque-card {
         display: flex;
         flex-direction: column;
@@ -255,6 +273,7 @@ img {
         text-align: left;
         padding: 20px;
     }
+
     .famille {
         display: flex;
         flex-direction: column;

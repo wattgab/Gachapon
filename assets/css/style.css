@@ -71,11 +71,47 @@ header {
 }
 
 nav {
-    position: relative;
     display: flex;
     align-items: center;
     gap: 16px;
+    position: relative;
 }
+
+nav ul li {
+    position: relative;
+}
+
+nav ul li::after {
+    content: "";
+    /* Contenu vide, obligatoire pour afficher le pseudo-élément */
+    position: absolute;
+    /* Positionné par rapport au lien (position: relative) */
+    left: 0;
+    bottom: 0;
+    width: 0;
+    /* Largeur nulle de base : le trait est invisible */
+    height: 2px;
+    /* Épaisseur du trait : 2 px */
+    background: var(--texte-footer);
+    transition: width .25s;
+    /* Le trait s'agrandit progressivement en 0,25 s */
+}
+
+/* Pseudo-classe :hover : quand la souris passe sur un lien du nav */
+nav ul li:hover {
+    scale: 1.2;
+}
+
+/* Au survol, le trait ::after du lien */
+nav ul li:hover::after {
+    width: 100%;
+    /* Le trait prend toute la largeur du lien */
+}
+
+nav a {
+    position: relative;
+}
+
 
 /* Téléphone : bouton visible, menu caché */
 .bouton-burger {
@@ -99,7 +135,7 @@ nav {
     gap: 16px;
     position: absolute;
     top: 100%;
-    left: 0;
+    right: 0;
     margin: 0;
     padding: 16px;
     list-style: none;
@@ -133,6 +169,12 @@ nav {
     width: 13%;
     height: 13%;
     object-fit: cover;
+}
+
+li a {
+    text-decoration: none;
+    color: white;
+    font-size: 1em;
 }
 
 /* Ordinateur */
@@ -177,8 +219,6 @@ nav {
     }
 
     li a {
-        text-decoration: none;
-        color: white;
         font-size: 1.5em;
     }
 }
@@ -245,8 +285,8 @@ h1 {
     }
 
     .img-booster:hover {
-        transform: scale(1.1);
-        transition: 100ms;
+        transform: translate(0px, -3%);
+        transition: 300ms;
     }
 }
 
@@ -366,6 +406,10 @@ footer {
     display: flex;
     flex-direction: column;
     gap: 20px;
+}
+
+.logo-footer {
+    width: 25%;
 }
 
 @media screen and (min-width:768px) {
