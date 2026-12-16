@@ -199,6 +199,10 @@ h1 {
     color: var(--or);
 }
 
+h2 {
+    margin-bottom: 5px;
+}
+
 .card-cartedispo {
     width: 350px;
     padding: 25px;
@@ -214,9 +218,14 @@ h1 {
     text-align: left;
 }
 
+.card-cartedispo p:first-child {
+    font-size: 1.3em;
+}
+
 .ligne-cartes-debloquee {
     color: var(--or);
     font-size: 2rem;
+    font-weight: 800;
 }
 
 .Bibliotheque-card {
@@ -239,6 +248,10 @@ h1 {
     gap: 30px;
 }
 
+.les-cartes img:hover {
+    scale: 1.1;
+}
+
 img {
     width: 46%;
 }
@@ -247,6 +260,7 @@ img {
     .card-cartedispo {
         margin-left: 30px;
     }
+
     .Bibliotheque-card {
         display: flex;
         flex-direction: column;
@@ -255,6 +269,7 @@ img {
         text-align: left;
         padding: 20px;
     }
+
     .famille {
         display: flex;
         flex-direction: column;
