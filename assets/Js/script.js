@@ -1,7 +1,8 @@
 // liste de toutes les cartes
 // rajouter carte en copian le modele
-
-let cardList = [
+let cardList;
+let initCards = ()=>{
+    cardList = [
     {"name":"canard de neige","rarity":"common","link":"canard-de-neige.png","family":"noel","nbr":0},
     {"name":"canard cadeau","rarity":"common","link":"canard-cadeau.png","family":"noel","nbr":0},
     {"name":"canard fantôme","rarity":"common","link":"canard-fantome.png","family":"halloween","nbr":0},
@@ -9,9 +10,11 @@ let cardList = [
     {"name":"canarcerf","rarity":"epic","link":"canarcerf.png","family":"noel","nbr":0},
     {"name":"pr duck-kensttein","rarity":"rare","link":"pr-duck-kenstein.png","family":"halloween","nbr":0},
     {"name":"le père canard","rarity":"legendary","link":"le-pere-canard.png","family":"noel","nbr":0},
-];
+];}
+initCards()
 
 let resetCards = ()=>{
+    initCards()
     cardList.forEach(x=>{x.nbr=0
         window.localStorage.setItem("collection",JSON.stringify(cardList))
         console.log("cards reset")
