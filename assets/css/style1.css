@@ -214,7 +214,7 @@ h1 {
     text-align: left;
 }
 
-.compteur-carte {
+.ligne-cartes-debloquee {
     color: var(--or);
     font-size: 2rem;
 }
