@@ -4,14 +4,16 @@ const btnLast = document.querySelector("#bouton-precedent");
 
 
 
-let changeCard = (pack,nbr,st)=>{
-    shownCard.style.transition="0.5s";
-    shownCard.style.transform=`translatey(${-st*300}px)`;
+let changeCard = (pack,nbr)=>{
+    shownCard.src = "assets/img/dos-de-carte.png"
+    setTimeout(()=>{
+    shownCard.style.transition="0.3s";
+    shownCard.style.transform=`rotate3d(0,1,0,90deg)`;
     setTimeout(()=>{
         displayCard(pack,nbr)
-        shownCard.style.transition="0s";
-        shownCard.style.transform="translatey(0px)"
-    },1)
+        shownCard.style.transition="0.3s";
+        shownCard.style.transform=`rotate3d(0,1,0,0deg)`
+    },300)},200)
 }
 
 let displayCard = (pack,nbr)=>{
@@ -24,8 +26,8 @@ if(packNumber>0){
     window.localStorage.setItem("boosters",packNumber)
     let pack = boosterOpen();
     let nbrCard = 0;
-    btnLast.addEventListener("click",()=>{if(nbrCard>0){nbrCard--,changeCard(pack,nbrCard,-1)}})
-    btnNext.addEventListener("click",()=>{if(nbrCard<4){nbrCard++,changeCard(pack,nbrCard,1)}})
+    btnLast.addEventListener("click",()=>{if(nbrCard>0){nbrCard--,changeCard(pack,nbrCard)}})
+    btnNext.addEventListener("click",()=>{if(nbrCard<4){nbrCard++,changeCard(pack,nbrCard)}})
     displayCard(pack,nbrCard)
 }else{
      console.log("erreur")

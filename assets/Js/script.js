@@ -1,3 +1,16 @@
+/**
+ * sort le pack de moins rare a plus rare
+ * @param {*}
+ */
+let sort = (sorting)=>{
+    let xxx = new Array;
+    sorting.forEach(x=>{if( x.rarity==="common"){xxx.push(x)}})
+    sorting.forEach(x=>{if( x.rarity==="rare"){xxx.push(x)}})
+    sorting.forEach(x=>{if( x.rarity==="epic"){xxx.push(x)}})
+    sorting.forEach(x=>{if( x.rarity==="legendary"){xxx.push(x)}})
+    return xxx
+}
+
 // liste de toutes les cartes
 // rajouter carte en copian le modele
 let cardList;
@@ -10,11 +23,14 @@ let initCards = ()=>{
     {"name":"canarcerf","rarity":"epic","link":"canarcerf.png","family":"noel","nbr":0},
     {"name":"pr duck-kensttein","rarity":"rare","link":"pr-duck-kenstein.png","family":"halloween","nbr":0},
     {"name":"le père canard","rarity":"legendary","link":"le-pere-canard.png","family":"noel","nbr":0},
+    {"name":"canard couacnaper","rarity":"epic","link":"canard-coucnaper.png","family":"halloween","nbr":0},
+    {"name":"canard pq","rarity":"common","link":"canard-pq.png","family":"halloween","nbr":0},
 ];}
 initCards()
 
 let resetCards = ()=>{
     initCards()
+    cardList = sort(cardList)
     cardList.forEach(x=>{x.nbr=0
         window.localStorage.setItem("collection",JSON.stringify(cardList))
         console.log("cards reset")
@@ -42,6 +58,7 @@ let paques = new Array;
 let voyageur = new Array;
 let vacances = new Array;
 let classique = new Array;
+cardList = sort(cardList)
 cardList.forEach(element => {
     if(element.family==="halloween"){halloween.push(element)}
     else if(element.family==="noel"){noel.push(element)}
@@ -86,25 +103,22 @@ let addToCollection = (newcards)=>{
     })
 }
 
-/**
- * sort le pack de moins rare a plus rare
- * @param {*}
- */
-let sort = (sorting)=>{
-    let xxx = new Array;
-    sorting.forEach(x=>{if( x.rarity==="common"){xxx.push(x)}})
-    sorting.forEach(x=>{if( x.rarity==="rare"){xxx.push(x)}})
-    sorting.forEach(x=>{if( x.rarity==="epic"){xxx.push(x)}})
-    sorting.forEach(x=>{if( x.rarity==="legendary"){xxx.push(x)}})
-    return xxx
-}
+let money ;
+if(window.localStorage.getItem("money")){money=window.localStorage.getItem("money")}
+else{money = 0}
+const moneyOnScreen = document.querySelector(".nombre-jetons");
+moneyOnScreen.textContent=money
 
 /**
 *carte commune mise dans pack
 * @param {*}
 */
 let getCommon = (packed)=>{
-    return packed.push(commonCards[Math.floor(Math.random()*commonCards.length)])
+    let object = commonCards[Math.floor(Math.random()*commonCards.length)]
+    if(cardList.find(x=>x.name==object.name).nbr>0){money=parseInt(money)+10}
+    window.localStorage.setItem("money",money)
+    moneyOnScreen.textContent=money
+    return packed.push(object)
 }
 
 /**
@@ -112,7 +126,11 @@ let getCommon = (packed)=>{
 * @param {*}
 */
 let getRare = (packed)=>{
-    return packed.push(rareCards[Math.floor(Math.random()*rareCards.length)])
+    let object = rareCards[Math.floor(Math.random()*rareCards.length)]
+    if(cardList.find(x=>x.name==object.name).nbr>0){money=parseInt(money)+20}
+    window.localStorage.setItem("money",money)
+    moneyOnScreen.textContent=money
+    return packed.push(object)
 }
 
 /**
@@ -120,7 +138,11 @@ let getRare = (packed)=>{
 * @param {*}
 */
 let getEpic = (packed)=>{
-    return packed.push(epicCards[Math.floor(Math.random()*epicCards.length)])
+    let object = epicCards[Math.floor(Math.random()*epicCards.length)]
+    if(cardList.find(x=>x.name==object.name).nbr>0){money=parseInt(money)+40}
+    window.localStorage.setItem("money",money)
+    moneyOnScreen.textContent=money
+    return packed.push(object)
 }
 
 /**
@@ -128,7 +150,11 @@ let getEpic = (packed)=>{
 * @param {*}
 */
 let getLegendary = (packed)=>{
-    return packed.push(legendaryCards[Math.floor(Math.random()*legendaryCards.length)])
+    let object = legendaryCards[Math.floor(Math.random()*legendaryCards.length)]
+    if(cardList.find(x=>x.name==object.name).nbr>0){money=parseInt(money)+100}
+    window.localStorage.setItem("money",money)
+    moneyOnScreen.textContent=money
+    return packed.push(object)
 }
 
 
@@ -163,13 +189,13 @@ let newTime = new Date();
 
 let changetime = ()=>{
     window.localStorage.setItem("time",time)
-    window.localStorage.setItem("boosters",packNumber)
     newTime = Date.now();
     let temp = parseInt((newTime-time)/1000);
     if(temp>=interval){
         if(packNumber<5){
         time=parseInt(time)+interval*1000
         packNumber=parseInt(packNumber)+1
+        window.localStorage.setItem("boosters",packNumber)
         }else{
             time=parseInt(time)+interval*1000
         }
@@ -184,3 +210,8 @@ let resetTime = ()=>{
     packNumber = 0;
     window.localStorage.setItem("boosters",packNumber)
 }
+
+
+// stop a la triche !!!
+
+document.addEventListener("DOMContentLoaded",()=>packNumber=window.localStorage.getItem("boosters"))

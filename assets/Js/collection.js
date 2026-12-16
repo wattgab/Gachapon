@@ -1,7 +1,9 @@
 let lescartes = document.querySelector(".Bibliotheque-card");
 
 let showCards = ()=>{
-cardList.forEach(x=>{
+    let trying = ()=>{ let tempNmr = 0 ;cardList.forEach(x=>{if(x.nbr>0){tempNmr++}});;return tempNmr}
+    document.querySelector(".nb-cartes-debloquee").textContent= trying()
+    cardList.forEach(x=>{
     let temp = document.createElement("img");
     if(x.nbr){
     temp.src=`assets/img/${x.link}`
