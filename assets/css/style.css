@@ -37,6 +37,39 @@ body {
 
 /* Header */
 
+header {
+    background-color: var(--fond-bandeau);
+    padding-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.header-haut {
+    display: flex;
+    align-items: center;
+    gap: 75px;
+}
+
+.logo-header {
+    margin: 20px;
+    width: 20vw;
+}
+
+.titre-jeu {
+    color: white;
+    font-family: "Bagel Fat One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2.5rem;
+    padding-bottom: 10px;
+}
+
+.identite-jeu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
 nav {
     position: relative;
     display: flex;
@@ -57,6 +90,7 @@ nav {
     display: block;
     width: 48px;
     height: auto;
+    width: 15vw;
 }
 
 .menu-principal {
@@ -81,21 +115,24 @@ nav {
     display: flex;
     align-items: center;
     gap: 11px;
-    margin-left: auto;
+    margin-left: 0 auto;
     /* pousse les jetons à droite */
     color: var(--or);
     font-weight: 800;
+    justify-content: center
 }
 
 .nombre-jetons {
     margin: 0;
     color: #d99a2b;
-    width: 600;
+    font-weight: 800;
+    font-size: 1.5em;
 }
 
 .jeton {
-    width: 10%;
-    height: 10%;
+    width: 13%;
+    height: 13%;
+    object-fit: cover;
 }
 
 /* Ordinateur */
@@ -118,14 +155,35 @@ nav {
         width: 60px;
         height: 60px;
     }
+
+    .jetons-coins {
+        margin-right: 20px;
+    }
+
+    header {
+        flex-direction: row;
+        gap: 47px;
+    }
+
+    .header-haut {
+        flex: 1;
+        gap: 0px;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo-header {
+        width: 5vw;
+    }
+
+    li a {
+        text-decoration: none;
+        color: white;
+        font-size: 1.5em;
+    }
 }
 
 /* Fin header */
-
-body {
-    display: flex;
-    flex-direction: column;
-}
 
 main {
     display: flex;
