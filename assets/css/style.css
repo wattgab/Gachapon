@@ -217,6 +217,11 @@ h1 {
     color: var(--texte)
 }
 
+.bouton-ouvrir:hover {
+    background-color: #f0bb60;
+    scale: 1.1;
+}
+
 .cadre-booster-dispo {
     width: 150px;
     padding: 15px;
@@ -244,6 +249,98 @@ h1 {
         transition: 100ms;
     }
 }
+
+/* Page booster */
+
+.cadre-num-carte {
+    width: 150px;
+    padding: 23px 15px;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.10), rgba(255, 255, 255, 0.03));
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-top-color: rgba(255, 255, 255, 0.35);
+    border-left-color: rgba(255, 255, 255, 0.35);
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+    color: var(--or);
+    font-weight: 800;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.affichage-img-booster {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.50);
+}
+
+.navigation-cartes {
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.bouton-fleche {
+    border-radius: 100px;
+    background-color: #415A77;
+    justify-content: center;
+    align-items: center;
+    border: 0px;
+    width: 12vw;
+    height: 12vw;
+}
+
+.bouton-fleche:hover {
+    background-color: var(--texte-footer);
+    scale: 1.2;
+}
+
+.bouton-fleche img {
+    width: 30%;
+}
+
+#bouton-precedent {
+    padding-right: 5px;
+    padding-top: 5px;
+}
+
+#bouton-suivant {
+    padding-left: 5px;
+    padding-top: 5px;
+}
+
+.bouton-fermer-booster {
+    background-color: var(--or);
+    padding: 12px 70px;
+    border: none;
+    border-radius: 20px;
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 1.2em;
+    color: var(--texte);
+    text-decoration: none;
+}
+
+.bouton-fermer-booster:hover {
+    background-color: #f0bb60;
+    scale: 1.1;
+}
+
+@media screen and (min-width:768px) {
+    .bouton-fleche {
+        width: 3.5vw;
+        height: 3.5vw;
+    }
+
+    .navigation-cartes {
+        width: 15%;
+    }
+}
+
+/* Fin page booster */
 
 footer {
     background-color: var(--fond-bandeau);
