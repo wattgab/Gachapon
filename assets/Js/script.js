@@ -25,6 +25,7 @@ let initCards = ()=>{
     {"name":"le père canard","rarity":"legendary","link":"le-pere-canard.png","family":"noel","nbr":0},
     {"name":"canard couacnaper","rarity":"epic","link":"canard-coucnaper.png","family":"halloween","nbr":0},
     {"name":"canard pq","rarity":"common","link":"canard-pq.png","family":"halloween","nbr":0},
+    {"name":"canard vampire","rarity":"common","link":"canard-vampire.png","family":"halloween","nbr":0},
 ];}
 initCards()
 
@@ -35,6 +36,17 @@ let resetCards = ()=>{
         window.localStorage.setItem("collection",JSON.stringify(cardList))
         console.log("cards reset")
     })
+}
+
+if(window.localStorage.getItem("collection")){
+    let compare =JSON.parse(window.localStorage.getItem("collection"))
+    if( compare.length===cardList.length){cardList=compare}
+    else{
+        for(let i=compare.length;i<cardList.length;i++){
+            compare.push(cardList[i])
+        }
+        cardList = sort(compare)
+    }
 }
 
 let lockedCard = "assets/img/card-bloque.png"
@@ -90,7 +102,7 @@ let boosterOpen = ()=>{
 }
 
 
-if(window.localStorage.getItem("collection")){cardList =JSON.parse(window.localStorage.getItem("collection"))}
+
 
 
 /**
@@ -194,10 +206,12 @@ let changetime = ()=>{
     if(temp>=interval){
         if(packNumber<5){
         time=parseInt(time)+interval*1000
+        window.localStorage.setItem("time",time)
         packNumber=parseInt(packNumber)+1
         window.localStorage.setItem("boosters",packNumber)
         }else{
-            time=parseInt(time)+interval*1000
+            time=parseInt(time)+interval*1000     
+            window.localStorage.setItem("time",time)
         }
     }
     setTimeout(()=>changetime(),1000)

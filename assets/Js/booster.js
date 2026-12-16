@@ -13,7 +13,7 @@ let changeCard = (pack,nbr)=>{
         displayCard(pack,nbr)
         shownCard.style.transition="0.3s";
         shownCard.style.transform=`rotate3d(0,1,0,0deg)`
-    },300)},200)
+    },300)},150)
 }
 
 let displayCard = (pack,nbr)=>{
@@ -31,6 +31,7 @@ if(packNumber>0){
     displayCard(pack,nbrCard)
 }else{
      console.log("erreur")
+     shownCard.src=lockedCard
 }
 
 
