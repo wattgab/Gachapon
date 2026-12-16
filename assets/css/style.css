@@ -74,6 +74,11 @@ nav {
     display: flex;
     align-items: center;
     gap: 16px;
+    position: relative;
+}
+
+nav ul li {
+    position: relative;
 }
 
 nav ul li::after {
