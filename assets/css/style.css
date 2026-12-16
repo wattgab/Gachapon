@@ -245,8 +245,8 @@ h1 {
     }
 
     .img-booster:hover {
-        transform: scale(1.1);
-        transition: 100ms;
+        transform: translate(0px, -3%);
+        transition: 300ms;
     }
 }
 
