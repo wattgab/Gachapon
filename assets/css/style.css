@@ -217,6 +217,11 @@ h1 {
     color: var(--texte)
 }
 
+.bouton-ouvrir:hover {
+    background-color: #f0bb60;
+    scale: 1.1;
+}
+
 .cadre-booster-dispo {
     width: 150px;
     padding: 15px;
@@ -315,7 +320,8 @@ h1 {
     font-style: normal;
     font-weight: 600;
     font-size: 1.2em;
-    color: var(--texte)
+    color: var(--texte);
+    text-decoration: none;
 }
 
 .bouton-fermer-booster:hover {
