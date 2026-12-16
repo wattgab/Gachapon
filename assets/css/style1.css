@@ -244,12 +244,16 @@ img {
 }
 
 @media screen and (min-width: 768px) {
+    .card-cartedispo {
+        margin-left: 30px;
+    }
     .Bibliotheque-card {
         display: flex;
         flex-direction: column;
         flex-wrap: wrap;
         gap: 40px;
         text-align: left;
+        padding: 20px;
     }
     .famille {
         display: flex;
