@@ -1,3 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bagel+Fat+One&display=swap');
+
 :root {
     /* Fonds */
     --fond-centre: #10253d;
@@ -21,6 +24,52 @@
     padding: 0%;
     margin: 0%;
 }
+
+body {
+    display: flex;
+    flex-direction: column;
+    color: var(--texte);
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 500;
+}
+
+/* Header */
+
+header {
+    background-color: var(--fond-bandeau);
+    padding-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.header-haut {
+    display: flex;
+    align-items: center;
+    gap: 75px;
+}
+
+.logo-header {
+    margin: 20px;
+    width: 20vw;
+}
+
+.titre-jeu {
+    color: white;
+    font-family: "Bagel Fat One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2.5rem;
+    padding-bottom: 10px;
+}
+
+.identite-jeu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
 nav {
     position: relative;
     display: flex;
@@ -36,50 +85,105 @@ nav {
     background: none;
     cursor: pointer;
 }
-.bouton-burger img { display: block; width: 48px; height: auto; }
+
+.bouton-burger img {
+    display: block;
+    width: 48px;
+    height: auto;
+    width: 15vw;
+}
 
 .menu-principal {
     display: none;
     flex-direction: column;
     gap: 16px;
-    position: absolute; top: 100%; left: 0;
-    margin: 0; padding: 16px;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    margin: 0;
+    padding: 16px;
     list-style: none;
     background: var(--fond-bandeau);
     z-index: 10;
 }
-.menu-principal.ouvert { display: flex; }
+
+.menu-principal.ouvert {
+    display: flex;
+}
 
 .jetons-coins {
     display: flex;
     align-items: center;
     gap: 11px;
-    margin-left: auto;      /* pousse les jetons à droite */
+    margin-left: 0 auto;
+    /* pousse les jetons à droite */
     color: var(--or);
     font-weight: 800;
+    justify-content: center
 }
-.nombre-jetons { margin: 0; }
-.jeton { width: 49px; height: 49px; }
+
+.nombre-jetons {
+    margin: 0;
+    color: #d99a2b;
+    font-weight: 800;
+    font-size: 1.5em;
+}
+
+.jeton {
+    width: 13%;
+    height: 13%;
+    object-fit: cover;
+}
 
 /* Ordinateur */
 @media (min-width: 768px) {
-.bouton-burger { display: none; }
+    .bouton-burger {
+        display: none;
+    }
 
-.menu-principal {
-    display: flex;        /* écrase le display: none */
-    flex-direction: row;
-    gap: 47px;
-    position: static;
-    padding: 0;
-    background: none;
-}
-.jeton { width: 60px; height: 60px; }
+    .menu-principal {
+        display: flex;
+        /* écrase le display: none */
+        flex-direction: row;
+        gap: 47px;
+        position: static;
+        padding: 0;
+        background: none;
+    }
+
+    .jeton {
+        width: 60px;
+        height: 60px;
+    }
+
+    .jetons-coins {
+        margin-right: 20px;
+    }
+
+    header {
+        flex-direction: row;
+        gap: 47px;
+    }
+
+    .header-haut {
+        flex: 1;
+        gap: 0px;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo-header {
+        width: 5vw;
+    }
+
+    li a {
+        text-decoration: none;
+        color: white;
+        font-size: 1.5em;
+    }
 }
 
-body {
-    display: flex;
-    flex-direction: column;
-}
+/* Fin header */
 
 main {
     display: flex;
