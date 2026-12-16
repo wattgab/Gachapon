@@ -218,7 +218,7 @@ footer {
     padding: 30px;
     padding-top: 40px;
     color: var(--texte-footer);
-    font-size: 1.3em;
+    font-size: 1.1em;
 }
 
 .footer-haut {
@@ -235,4 +235,21 @@ footer {
     display: flex;
     flex-direction: column;
     gap: 20px;
+}
+
+@media screen and (min-width:768px) {
+    .footer-haut {
+        flex-direction: row;
+        gap: 0;
+        justify-content: space-around;
+    }
+
+    .logo-footer {
+        width: 6%;
+    }
+
+    .footer-bas {
+        flex-direction: row;
+        justify-content: space-between;
+    }
 }
