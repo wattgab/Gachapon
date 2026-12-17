@@ -205,6 +205,9 @@ li a {
     header {
         flex-direction: row;
         gap: 47px;
+        position: sticky;
+        top: 0;
+        z-index: 200;
     }
 
     .header-haut {
