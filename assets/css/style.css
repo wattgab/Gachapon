@@ -244,9 +244,15 @@ h1 {
     color: var(--or);
 }
 
+.boutons-ouvrir-booster {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
 .bouton-ouvrir {
     background-color: var(--or);
-    padding: 12px 70px;
+    padding: 12px 89px;
     border: none;
     border-radius: 20px;
     font-family: "Outfit", sans-serif;
@@ -258,6 +264,42 @@ h1 {
 }
 
 .bouton-ouvrir:hover {
+    background-color: #f0bb60;
+    scale: 1.1;
+}
+
+.bouton-acheter {
+    background-color: var(--or);
+    padding: 12px 30px;
+    border: none;
+    border-radius: 20px;
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 1.2em;
+    color: var(--texte);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.bouton-acheter img {
+    width: 10vw;
+}
+
+.bouton-prix {
+    display: flex;
+    align-items: center;
+}
+
+.bouton-acheter span {
+    font-weight: 800;
+}
+
+.bouton-acheter:hover {
     background-color: #f0bb60;
     scale: 1.1;
 }
@@ -289,6 +331,14 @@ h1 {
         transition: 300ms;
         scale: 1.03;
     }
+
+    .boutons-ouvrir-booster {
+        flex-direction: row;
+    }
+
+    .bouton-acheter img {
+        width: 3vw;
+    }
 }
 
 /* Page collection */
@@ -301,6 +351,7 @@ h1 {
     background: radial-gradient(var(--fond-centre), var(--fond-bord));
     padding-top: 20px;
     gap: 20px;
+    padding-top: 40px;
 }
 
 h1 {
