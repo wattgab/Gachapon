@@ -40,6 +40,12 @@ let initCards = ()=>{
     {"name":"valet de canard","rarity":"common","link":"valet-de-canard.png","family":"classique","nbr":0},
     {"name":"deux de canard","rarity":"common","link":"deux-de-canard.png","family":"classique","nbr":0},
     {"name":"l'as de canard","rarity":"common","link":"l'as-de-canard.png","family":"classique","nbr":0},
+    {"name":"canardo en randonnée","rarity":"common","link":"canardo-en-randonnee.png","family":"vacances","nbr":0},
+    {"name":"canardo fait du ski","rarity":"common","link":"canardo-fait-du-ski.png","family":"vacances","nbr":0},
+    {"name":"canardo à la piscine","rarity":"common","link":"carnado-a-la-piscine.png","family":"vacances","nbr":0},
+    {"name":"canardo en plongée","rarity":"rare","link":"canardo_en_plongee.png","family":"vacances","nbr":0},
+    {"name":"canardo à la plage","rarity":"epic","link":"canardo-a-la-plage.png","family":"vacances","nbr":0},
+    {"name":"canardo, peint","rarity":"legendary","link":"canardo-peint.png","family":"vacances","nbr":0},
 ];}
 initCards()
 
@@ -242,4 +248,5 @@ let resetTime = ()=>{
 
 // stop a la triche !!!
 
+let okJeTricheMdr = (x)=>{for(let i =0;i<x;i++){boosterOpen()}};
 document.addEventListener("DOMContentLoaded",()=>packNumber=window.localStorage.getItem("boosters"))
