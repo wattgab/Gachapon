@@ -323,10 +323,12 @@ h1 {
 
 .regles {
     box-sizing: border-box;
-    width: 80%;
-    max-width: 900px;
-    margin: 30px auto;
-    padding: 110px 120px;
+    width: 90vw;
+    max-width: none;
+    margin: 10px auto;
+    padding: 100px 23%;
+    font-size: 0.80em;
+    background-image: url(../img/regle-tel.png);
     background-size: 100% 100%;
     /* l'image prend toute la boîte */
     background-repeat: no-repeat;
@@ -372,6 +374,11 @@ h1 {
         background-image: url(../img/regle-desktop.png);
         width: 80%;
         height: auto;
+        padding: 110px 120px;
+        width: 80%;
+        max-width: 900px;
+        margin: 30px auto;
+        font-size: 1em;
     }
 }
 
