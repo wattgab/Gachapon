@@ -450,11 +450,11 @@ h2 {
     justify-content: center;
 }
 
-.les-cartes img:hover {
+.les-cartes div:hover {
     scale: 1.1;
 }
 
-.les-cartes img {
+.les-cartes div {
     position: relative;
 }
 
