@@ -17,15 +17,29 @@ let cardList;
 let initCards = ()=>{
     cardList = [
     {"name":"canard de neige","rarity":"common","link":"canard-de-neige.png","family":"noel","nbr":0},
+    {"name":"le couwinsh","rarity":"common","link":"le-couwinsh.png","family":"noel","nbr":0},
     {"name":"canard cadeau","rarity":"common","link":"canard-cadeau.png","family":"noel","nbr":0},
     {"name":"canard fantôme","rarity":"common","link":"canard-fantome.png","family":"halloween","nbr":0},
     {"name":"canard diabolique","rarity":"legendary","link":"canard-diabolique.png","family":"halloween","nbr":0},
     {"name":"canarcerf","rarity":"epic","link":"canarcerf.png","family":"noel","nbr":0},
+    {"name":"canard lutin","rarity":"rare","link":"canard-lutin.png","family":"noel","nbr":0},
     {"name":"pr duck-kensttein","rarity":"rare","link":"pr-duck-kenstein.png","family":"halloween","nbr":0},
     {"name":"le père canard","rarity":"legendary","link":"le-pere-canard.png","family":"noel","nbr":0},
     {"name":"canard couacnaper","rarity":"epic","link":"canard-coucnaper.png","family":"halloween","nbr":0},
     {"name":"canard pq","rarity":"common","link":"canard-pq.png","family":"halloween","nbr":0},
     {"name":"canard vampire","rarity":"common","link":"canard-vampire.png","family":"halloween","nbr":0},
+    {"name":"toutancouacmon","rarity":"common","link":"toutancouacmon.png","family":"voyageur","nbr":0},
+    {"name":"london couac","rarity":"common","link":"london-couac.png","family":"voyageur","nbr":0},
+    {"name":"couac di mozarella","rarity":"common","link":"couac-di-mozarella.png","family":"voyageur","nbr":0},
+    {"name":"canarda","rarity":"rare","link":"canarda.png","family":"voyageur","nbr":0},
+    {"name":"new-couac-city","rarity":"epic","link":"new-couac-city.png","family":"voyageur","nbr":0},
+    {"name":"couacstave","rarity":"legendary","link":"couacstave.png","family":"voyageur","nbr":0},
+    {"name":"joker de canard","rarity":"legendary","link":"joker-de-canard.png","family":"classique","nbr":0},
+    {"name":"roi de canard","rarity":"epic","link":"roi-de-canard.png","family":"classique","nbr":0},
+    {"name":"dame de canard","rarity":"rare","link":"dame-de-canard.png","family":"classique","nbr":0},
+    {"name":"valet de canard","rarity":"common","link":"valet-de-canard.png","family":"classique","nbr":0},
+    {"name":"deux de canard","rarity":"common","link":"deux-de-canard.png","family":"classique","nbr":0},
+    {"name":"l'as de canard","rarity":"common","link":"l'as-de-canard.png","family":"classique","nbr":0},
 ];}
 initCards()
 
