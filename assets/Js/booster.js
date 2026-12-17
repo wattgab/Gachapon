@@ -1,10 +1,11 @@
 const shownCard = document.querySelector(".affichage-img-booster");
 const btnNext = document.querySelector("#bouton-suivant");
 const btnLast = document.querySelector("#bouton-precedent");
-
+const cardNoise = new Audio("assets/sounds/son-tourner-carte.mp3")
 
 
 let changeCard = (pack,nbr)=>{
+    cardNoise.play();
     shownCard.src = "assets/img/dos-de-carte.png"
     setTimeout(()=>{
     shownCard.style.transition="0.3s";
