@@ -1,19 +1,34 @@
 const openPack = document.querySelector(".bouton-ouvrir");
 const nbrBooster = document.querySelector(".nb-booster-dispo");
 const boosterImg = document.querySelector(".img-booster");
-const waitingMin  = document.querySelector("#minute")
-const waitingSec = document.querySelector("#seconde")
+const waitingMin  = document.querySelector("#minute");
+const waitingSec = document.querySelector("#seconde");
+const buyPack = document.querySelector(".bouton-acheter");
 
 let startOpening= ()=> {
-    if(packNumber>0){
+    packNumber=window.localStorage.getItem("boosters")
+    if(parseInt(packNumber)>0){
+        window.localStorage.setItem("openType","timer")
     window.location.href="booster.html"
     }else{
         alert(`pas de booster disponible`)
     }
 }
 
+let paidPack = ()=>{
+    console.log("ok")
+    money = window.localStorage.getItem("money")
+    if(parseInt(money)>=1000){
+        window.localStorage.setItem("openType","buy")
+        window.location.href="booster.html"
+    }else{
+        alert(`pas assez de pieces`)
+    }
+}
+
 openPack.addEventListener("click",()=>startOpening())
 boosterImg.addEventListener("click",()=>startOpening())
+buyPack.addEventListener("click",()=>paidPack())
 
 
 

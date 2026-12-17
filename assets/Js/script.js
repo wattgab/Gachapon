@@ -80,7 +80,7 @@ cardList.forEach(element => {
     else if(element.family==="vacances"){vacances.push(element)}
 });
 
-
+let openingType = null;
 
 /**
 *ouvre un booster et renvoie 5 cartes aléatoire

@@ -21,14 +21,23 @@ let displayCard = (pack,nbr)=>{
     shownCard.src = `assets/img/${pack[nbr].link}`;
 }
 
-if(packNumber>0){
+money = parseInt(window.localStorage.getItem("money"))
+packNumber = parseInt(window.localStorage.getItem("boosters"))
+
+
+if((packNumber>0&&(window.localStorage.getItem("openType")==="timer"))||(money>=1000&&(window.localStorage.getItem("openType")==="buy"))){
+    if(window.localStorage.getItem("openType")==="timer"){
     packNumber = parseInt(packNumber)-1;
     window.localStorage.setItem("boosters",packNumber)
+    }else if(window.localStorage.getItem("openType")==="buy"){
+    money = parseInt(money)-1000;
+    window.localStorage.setItem("money",money)
+    }
     let pack = boosterOpen();
     let nbrCard = 0;
     btnLast.addEventListener("click",()=>{if(nbrCard>0){nbrCard--,changeCard(pack,nbrCard)}})
     btnNext.addEventListener("click",()=>{if(nbrCard<4){nbrCard++,changeCard(pack,nbrCard)}})
-    displayCard(pack,nbrCard)
+    changeCard(pack,nbrCard)
 }else{
      console.log("erreur")
      shownCard.src=lockedCard
