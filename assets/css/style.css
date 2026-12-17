@@ -342,7 +342,6 @@ h2 {
     gap: 40px;
     text-align: left;
     align-items: center;
-    margin: 0 auto;
 }
 
 .famille {
@@ -356,6 +355,7 @@ h2 {
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
+    justify-content: center;
 }
 
 .les-cartes img:hover {
