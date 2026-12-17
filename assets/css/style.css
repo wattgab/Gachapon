@@ -321,6 +321,34 @@ h1 {
     color: var(--or);
 }
 
+.regles {
+    box-sizing: border-box;
+    width: 80%;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 110px 120px;
+    background-size: 100% 100%;
+    /* l'image prend toute la boîte */
+    background-repeat: no-repeat;
+    text-align: left;
+}
+
+.texte-commune {
+    color: #96EAA9;
+}
+
+.texte-rare {
+    color: #9DD0FF;
+}
+
+.texte-epique {
+    color: #CB93FA;
+}
+
+.texte-legendaire {
+    color: #DAB74D;
+}
+
 @media screen and (min-width: 768px) {
     .img-booster {
         width: 30vw;
@@ -338,6 +366,12 @@ h1 {
 
     .bouton-acheter img {
         width: 3vw;
+    }
+
+    .regles {
+        background-image: url(../img/regle-desktop.png);
+        width: 80%;
+        height: auto;
     }
 }
 
