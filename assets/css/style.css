@@ -459,10 +459,12 @@ h2 {
 
 .les-cartes div {
     position: relative;
+    width: 46%;
 }
 
-img {
-    width: 46%;
+.les-cartes div img {
+    display: block;
+    width: 100%;
 }
 
 @media screen and (min-width: 768px) {
@@ -487,13 +489,11 @@ img {
     }
 
     .les-cartes {
-        display: flex;
-        flex-wrap: wrap;
         gap: 30px;
     }
 
-    img {
-        width: 200px;
+    .les-cartes div {
+        width: 13vw;
     }
 }
 
