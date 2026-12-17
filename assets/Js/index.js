@@ -20,17 +20,26 @@ boosterImg.addEventListener("click",()=>startOpening())
 let actualiseBoosterNbr = ()=>{
     let tempo = interval-parseInt((Date.now()-parseInt(window.localStorage.getItem("time")))/1000)
     nbrBooster.textContent=packNumber;
-    if(tempo>599){
+    if(packNumber<5){if(tempo>599){
         waitingMin.textContent=parseInt(tempo/60)
-        waitingSec.textContent=parseInt(tempo%60)
+        if((tempo%60)<10){
+            waitingSec.textContent="0"+parseInt(tempo%60)
+        }else{
+            waitingSec.textContent=parseInt(tempo%60)}
     }else if(tempo>59){
         waitingMin.textContent="0"+parseInt(tempo/60)
-        waitingSec.textContent=parseInt(tempo%60)
+        if((tempo%60)<10){
+            waitingSec.textContent="0"+parseInt(tempo%60)
+        }else{
+            waitingSec.textContent=parseInt(tempo%60)}
     }else if(tempo>9){
         waitingMin.textContent="00"
         waitingSec.textContent=tempo
     }else{
         waitingSec.textContent="0"+tempo
+        waitingMin.textContent="00"
+    }}else{
+        waitingSec.textContent="00"
         waitingMin.textContent="00"
     }
     setTimeout(actualiseBoosterNbr,1000)

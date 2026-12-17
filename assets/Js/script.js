@@ -183,7 +183,7 @@ boutonBurger.addEventListener("click", () => {
 // test de chrono
 let packNumber = 0;
 let time ;
-let interval = 10;
+let interval = 900;
 
 if(window.localStorage.getItem("time")){
     time = window.localStorage.getItem("time");
@@ -193,7 +193,7 @@ if(window.localStorage.getItem("time")){
 if(window.localStorage.getItem("boosters")){
     packNumber = window.localStorage.getItem("boosters");
 }else{
-    packNumber = 0;
+    packNumber = 5;
 }
 
 
@@ -210,7 +210,7 @@ let changetime = ()=>{
         packNumber=parseInt(packNumber)+1
         window.localStorage.setItem("boosters",packNumber)
         }else{
-            time=parseInt(time)+interval*1000     
+            time=Date.now()   
             window.localStorage.setItem("time",time)
         }
     }
@@ -221,7 +221,7 @@ changetime()
 let resetTime = ()=>{
     time = Date.now();
     window.localStorage.setItem("time",time)
-    packNumber = 0;
+    packNumber = 5;
     window.localStorage.setItem("boosters",packNumber)
 }
 
