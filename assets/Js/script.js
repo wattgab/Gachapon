@@ -1,5 +1,5 @@
 /**
- * sort le pack de moins rare a plus rare
+ * sort les cartes de moins rare a plus rare
  * @param {*}
  */
 let sort = (sorting)=>{
@@ -11,8 +11,7 @@ let sort = (sorting)=>{
     return xxx
 }
 
-// liste de toutes les cartes
-// rajouter carte en copian le modele
+// liste de toutes les cartes avec leurs infos
 let cardList;
 let initCards = ()=>{
     cardList = [
@@ -46,8 +45,16 @@ let initCards = ()=>{
     {"name":"canardo en plongée","rarity":"rare","link":"canardo_en_plongee.png","family":"vacances","nbr":0},
     {"name":"canardo à la plage","rarity":"epic","link":"canardo-a-la-plage.png","family":"vacances","nbr":0},
     {"name":"canardo, peint","rarity":"legendary","link":"canardo-peint.png","family":"vacances","nbr":0},
+    {"name":"canard en chocolat","rarity":"common","link":"canard-en-chocolat.png","family":"paques","nbr":0},
+    {"name":"oeuf de couac","rarity":"common","link":"oeuf-de-couac.png","family":"paques","nbr":0},
+    {"name":"couache-de-pâques","rarity":"common","link":"couache-de-paques.png","family":"paques","nbr":0},
+    {"name":"le peintre de pâques","rarity":"rare","link":"le-peintre-de-paques.png","family":"paques","nbr":0},
+    {"name":"canardo fête pâques","rarity":"epic","link":"canardo-fete-paques.png","family":"paques","nbr":0},
+    {"name":"couac de pâques","rarity":"legendary","link":"couac-de-paques.png","family":"paques","nbr":0},
 ];}
 initCards()
+
+// reset en cas de probleme
 
 let resetCards = ()=>{
     initCards()
@@ -57,6 +64,8 @@ let resetCards = ()=>{
         console.log("cards reset")
     })
 }
+
+// permet d'ajouter des nouvelles cartes sur une sauvegarde
 
 if(window.localStorage.getItem("collection")){
     let compare =JSON.parse(window.localStorage.getItem("collection"))
@@ -68,6 +77,8 @@ if(window.localStorage.getItem("collection")){
         cardList = sort(compare)
     }
 }
+
+// lien pour la collection
 
 let lockedCard = "assets/img/card-bloque.png"
 
@@ -84,6 +95,8 @@ cardList.forEach(element => {
     else if(element.rarity==="legendary"){legendaryCards.push(element)}
 });
 
+// variables de famille et met les cartes dedans
+
 let halloween = new Array;
 let noel = new Array;
 let paques = new Array;
@@ -99,6 +112,8 @@ cardList.forEach(element => {
     else if(element.family==="classique"){classique.push(element)}
     else if(element.family==="vacances"){vacances.push(element)}
 });
+
+// permet de déterminer l'ouverture d'un booster payant ou gratuit
 
 let openingType = null;
 
@@ -134,6 +149,8 @@ let addToCollection = (newcards)=>{
         cardList.find(y=>y.name===x.name).nbr++
     })
 }
+
+// établie l'argent
 
 let money ;
 if(window.localStorage.getItem("money")){money=window.localStorage.getItem("money")}
@@ -189,6 +206,7 @@ let getLegendary = (packed)=>{
     return packed.push(object)
 }
 
+// menu burger
 
 const boutonBurger = document.querySelector("#bouton-burger");
 const menuPrincipal = document.querySelector("#menu-principal");
@@ -200,7 +218,8 @@ boutonBurger.addEventListener("click", () => {
 });
 
 
-// test de chrono
+// gére les pack chronometré
+
 let packNumber = 0;
 let time ;
 let interval = 900;
@@ -237,6 +256,8 @@ let changetime = ()=>{
     setTimeout(()=>changetime(),1000)
 }
 changetime()
+
+// reset le chrono
 
 let resetTime = ()=>{
     time = Date.now();
