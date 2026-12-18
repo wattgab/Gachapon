@@ -20,6 +20,10 @@
     --or: #d99a2b;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 * {
     padding: 0%;
     margin: 0%;
