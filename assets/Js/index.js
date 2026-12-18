@@ -5,6 +5,8 @@ const waitingMin  = document.querySelector("#minute");
 const waitingSec = document.querySelector("#seconde");
 const buyPack = document.querySelector(".bouton-acheter");
 
+// vérifie que le pack gratuit est valide
+
 let startOpening= ()=> {
     packNumber=window.localStorage.getItem("boosters")
     if(parseInt(packNumber)>0){
@@ -14,6 +16,8 @@ let startOpening= ()=> {
         alert(`pas de booster disponible`)
     }
 }
+
+// vérifie que le pack payant est valide
 
 let paidPack = ()=>{
     console.log("ok")
@@ -26,11 +30,13 @@ let paidPack = ()=>{
     }
 }
 
+// fetch les valeurs utiles
+
 openPack.addEventListener("click",()=>startOpening())
 boosterImg.addEventListener("click",()=>startOpening())
 buyPack.addEventListener("click",()=>paidPack())
 
-
+// fonction affichant le temp avant prochain pack
 
 let actualiseBoosterNbr = ()=>{
     let tempo = interval-parseInt((Date.now()-parseInt(window.localStorage.getItem("time")))/1000)
@@ -55,7 +61,7 @@ let actualiseBoosterNbr = ()=>{
         waitingMin.textContent="00"
     }}else{
         waitingSec.textContent="00"
-        waitingMin.textContent="00"
+        waitingMin.textContent="15"
     }
     setTimeout(actualiseBoosterNbr,1000)
 }

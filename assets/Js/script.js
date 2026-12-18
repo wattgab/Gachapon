@@ -252,7 +252,10 @@ let changetime = ()=>{
             time=Date.now()   
             window.localStorage.setItem("time",time)
         }
-    }
+    }else if(parseInt(packNumber)===5){
+            time=Date.now()   
+            window.localStorage.setItem("time",time)
+        }
     setTimeout(()=>changetime(),1000)
 }
 changetime()
