@@ -83,26 +83,25 @@ nav ul li {
 
 nav ul li::after {
     content: "";
-    /* Contenu vide, obligatoire pour afficher le pseudo-élément */
+    /* Contenu vide */
     position: absolute;
-    /* Positionné par rapport au lien (position: relative) */
+    /* Positionné par rapport au lien */
     left: 0;
     bottom: 0;
     width: 0;
-    /* Largeur nulle de base : le trait est invisible */
+    /* le trait est invisible de base */
     height: 2px;
-    /* Épaisseur du trait : 2 px */
+    /* Épaisseur du trait */
     background: var(--texte-footer);
     transition: width .25s;
     /* Le trait s'agrandit progressivement en 0,25 s */
 }
 
-/* Pseudo-classe :hover : quand la souris passe sur un lien du nav */
 nav ul li:hover {
     scale: 1.2;
 }
 
-/* Au survol, le trait ::after du lien */
+/* Au survol, le trait en dessous du lien */
 nav ul li:hover::after {
     width: 100%;
     /* Le trait prend toute la largeur du lien */
@@ -177,8 +176,7 @@ li a {
     font-size: 1em;
 }
 
-/* Ordinateur */
-@media (min-width: 768px) {
+@media screen and (min-width: 768px) {
     .bouton-burger {
         display: none;
     }
