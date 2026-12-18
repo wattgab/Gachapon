@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/script.js" defer></script>
+    <script src="assets/Js/booster.js" defer></script>
+    <title>Booster Ouverture</title>
+</head>
+
+<body>
+    <header>
+        <div class="header-haut">
+            <div class="identite-jeu">
+                <img src="assets/img/logo-canard.svg" alt="Logo" class="logo-header">
+                <p class="titre-jeu">Quack</p>
+            </div>
+            <nav>
+                <button id="bouton-burger" class="bouton-burger" aria-label="Ouvrir le menu" aria-expanded="false"
+                    aria-controls="menu-principal">
+                    <img src="assets/img/menu-burger.png" alt="Menu burger">
+                </button>
+                <ul id="menu-principal" class="menu-principal">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="collection.html">Collection</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="jetons-coins">
+            <p class="nombre-jetons"></p>
+            <img src="assets/img/cf8a6416-c161-4e0f-8311-71ec262e0e6b.png" alt="Jetons" class="jeton">
+        </div>
+    </header>
+    <main>
+        <div class="cadre-num-carte">
+            <p>Carte <span class="num-carte"></span>/5</p>
+        </div>
+        <img src="" alt="Image obtenue" class="affichage-img-booster">
+        <div class="navigation-cartes">
+            <button id="bouton-precedent" class="bouton-fleche" aria-label="Carte précédente">
+                <img src="assets/img/arrow_back_ios.png" alt="Bouton retour">
+            </button>
+            <button id="bouton-suivant" class="bouton-fleche" aria-label="Carte suivante">
+                <img src="assets/img/arrow_next_ios.png" alt="Bouton prochain">
+            </button>
+        </div>
+        <a href="index.html" class="bouton-fermer-booster">Fermer le booster</a>
+    </main>
+    <footer>
+        <div class="footer-haut">
+            <img class="logo-footer" src="assets/img/logo-canard.svg" alt="logo">
+            <p>Protection des données</p>
+            <p>Gestion des cookies</p>
+            <p>Contact</p>
+        </div>
+        <div class="footer-bas">
+            <p>Site réalisé par Tristan Monet, Gabriel Wattrelos, Charly Fauvel et Maëlyne Aignerelle</p>
+            <p>Mentions légales</p>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <title>Collection</title>
+    <script src="assets/Js/script.js" defer></script>
+    <script src="assets/Js/collection.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-haut">
+            <div class="identite-jeu">
+                <img src="assets/img/logo-canard.svg" alt="Logo" class="logo-header">
+                <p class="titre-jeu">Quack</p>
+            </div>
+            <nav>
+                <button id="bouton-burger" class="bouton-burger" aria-label="Ouvrir le menu" aria-expanded="false"
+                    aria-controls="menu-principal">
+                    <img src="assets/img/menu-burger.png" alt="Menu burger">
+                </button>
+                <ul id="menu-principal" class="menu-principal">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="collection.html">Collection</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="jetons-coins">
+            <p class="nombre-jetons"></p>
+            <img src="assets/img/cf8a6416-c161-4e0f-8311-71ec262e0e6b.png" alt="Jetons" class="jeton">
+        </div>
+    </header>
+    <main class="main-collection">
+        <div class="card-cartedispo">
+            <p>Cartes découvertes</p>
+            <p class="ligne-cartes-debloquee"><span class="nb-cartes-debloquee"></span>/36</p>
+        </div>
+        <div class="Bibliotheque-card">
+            <div class="famille">
+                <h2>Les canards d'Halloween :</h2>
+                <div class="les-cartes halloween"></div>
+            </div>
+            <div class="famille">
+                <h2>Les canards de Noël :</h2>
+                <div class="les-cartes noel"></div>
+            </div>
+            <div class="famille">
+                <h2>Les canards de Pâques :</h2>
+                <div class="les-cartes paques"></div>
+            </div>
+            <div class="famille">
+                <h2>Les canards voyageurs :</h2>
+                <div class="les-cartes voyageur"></div>
+            </div>
+            <div class="famille">
+                <h2>Les canards classiques :</h2>
+                <div class="les-cartes classique"></div>
+            </div>
+            <div class="famille">
+                <h2>Les canards en vacances :</h2>
+                <div class="les-cartes vacances"></div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="footer-haut">
+            <img class="logo-footer" src="assets/img/logo-canard.svg" alt="logo">
+            <p>Protection des données</p>
+            <p>Gestion des cookies</p>
+            <p>Contact</p>
+        </div>
+        <div class="footer-bas">
+            <p>Site réalisé par Tristan Monet, Gabriel Wattrelos, Charly Fauvel et Maëlyne Aignerelle</p>
+            <p>Mentions légales</p>
+        </div>
+    </footer>
+</body>
+
+</html>

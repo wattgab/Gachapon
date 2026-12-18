@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/Js/script.js" defer></script>
+    <script src="assets/Js/index.js" defer></script>
+    <title>GachaPon</title>
+
+</head>
+
+<body>
+    <header>
+        <div class="header-haut">
+            <div class="identite-jeu">
+                <img src="assets/img/logo-canard.svg" alt="Logo" class="logo-header">
+                <p class="titre-jeu">Quack</p>
+            </div>
+            <nav>
+                <button id="bouton-burger" class="bouton-burger" aria-label="Ouvrir le menu" aria-expanded="false"
+                    aria-controls="menu-principal">
+                    <img src="assets/img/menu-burger.png" alt="Menu burger">
+                </button>
+                <ul id="menu-principal" class="menu-principal">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="collection.html">Collection</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="jetons-coins">
+            <p class="nombre-jetons"></p>
+            <img src="assets/img/cf8a6416-c161-4e0f-8311-71ec262e0e6b.png" alt="Jetons" class="jeton">
+        </div>
+    </header>
+    <main>
+        <h1>Ouvrir un paquet</h1>
+        <img src="assets/img/booster-qwack.png" alt="Image du booster" class="img-booster">
+        <p class="texte-timer">
+            Prochain paquet gratuit dans
+            <span id="minute"></span>:<span id="seconde"></span>
+        </p>
+        <div class="boutons-ouvrir-booster">
+            <button class="bouton-ouvrir">Ouvrir</button>
+            <button class="bouton-acheter">
+                <p>Acheter un booster :</p>
+                <div class="bouton-prix">
+                    <span>1000</span>
+                    <img src="assets/img/cf8a6416-c161-4e0f-8311-71ec262e0e6b.png" alt="jetons">
+                </div>
+            </button>
+        </div>
+        <div class="cadre-booster-dispo">
+            <p class="ligne-booster-dispo"><span class="nb-booster-dispo"></span>/5</p>
+            <p>Boosters disponibles</p>
+        </div>
+        <div>
+            <p class="regles">Quack est un jeu de collection de cartes sur le thème des canards. Ouvre des boosters de 5
+                cartes et
+                essaie de compléter ta collection, répartie en six familles. <br><br>
+
+                Tu commences avec 5 boosters. Un nouveau booster gratuit arrive toutes les 15 minutes, avec 5 boosters
+                en réserve au maximum. <br><br>
+
+                Chaque carte a une rareté : <span class="texte-commune">commune (55 %)</span>, <span
+                    class="texte-rare">rare (30 %)</span>, <span class="texte-epique">épique (10 %)</span> ou <span
+                    class="texte-legendaire">légendaire (5 %)</span>. Si tu
+                tombes
+                sur une carte que tu as déjà, tu gagnes des jetons : 10, 20, 40 ou 100 selon sa rareté. Avec 1000
+                jetons, tu peux acheter un booster sans attendre. <br><br>
+
+                Retrouve tes découvertes sur la page Collection, où les cartes manquantes restent cachées. Sauras-tu
+                réunir tous les canards ?</p>
+        </div>
+    </main>
+    <footer>
+        <div class="footer-haut">
+            <img class="logo-footer" src="assets/img/logo-canard.svg" alt="logo">
+            <p>Protection des données</p>
+            <p>Gestion des cookies</p>
+            <p>Contact</p>
+        </div>
+        <div class="footer-bas">
+            <p>Site réalisé par Tristan Monet, Gabriel Wattrelos, Charly Fauvel et Maëlyne Aignerelle</p>
+            <p>Mentions légales</p>
+        </div>
+    </footer>
+</body>
+
+</html>

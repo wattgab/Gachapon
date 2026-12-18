@@ -1,0 +1,336 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bagel+Fat+One&display=swap');
+
+:root {
+    /* Fonds */
+    --fond-centre: #10253d;
+    /* centre du dégradé radial */
+    --fond-bord: #0d1b2a;
+    /* bord du dégradé radial */
+    --fond-bandeau: #1b263b;
+    /* header et footer */
+    --fond-encart: #415a7733;
+    /* encart « Cartes découvertes » */
+    --bleu-gris: #415a77;
+    /* bouton burger, ligne du footer */
+
+    /* Textes */
+    --texte: #ffffff;
+    --texte-footer: #8ba0bb;
+    --or: #d99a2b;
+}
+
+* {
+    padding: 0%;
+    margin: 0%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    color: var(--texte);
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 500;
+}
+
+/* Header */
+
+header {
+    background-color: var(--fond-bandeau);
+    padding-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.header-haut {
+    display: flex;
+    align-items: center;
+    gap: 75px;
+}
+
+.logo-header {
+    margin: 20px;
+    width: 20vw;
+}
+
+.titre-jeu {
+    color: white;
+    font-family: "Bagel Fat One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2.5rem;
+    padding-bottom: 10px;
+}
+
+.identite-jeu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+nav {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+/* Téléphone : bouton visible, menu caché */
+.bouton-burger {
+    display: block;
+    padding: 0;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.bouton-burger img {
+    display: block;
+    width: 48px;
+    height: auto;
+    width: 15vw;
+}
+
+.menu-principal {
+    display: none;
+    flex-direction: column;
+    gap: 16px;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    margin: 0;
+    padding: 16px;
+    list-style: none;
+    background: var(--fond-bandeau);
+    z-index: 10;
+}
+
+.menu-principal.ouvert {
+    display: flex;
+}
+
+.jetons-coins {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin-left: 0 auto;
+    /* pousse les jetons à droite */
+    color: var(--or);
+    font-weight: 800;
+    justify-content: center
+}
+
+.nombre-jetons {
+    margin: 0;
+    color: #d99a2b;
+    font-weight: 800;
+    font-size: 1.5em;
+}
+
+.jeton {
+    width: 13%;
+    height: 13%;
+    object-fit: cover;
+}
+
+li a {
+    text-decoration: none;
+    color: white;
+    font-size: 1em;
+}
+
+/* Ordinateur */
+@media (min-width: 768px) {
+    .bouton-burger {
+        display: none;
+    }
+
+    .menu-principal {
+        display: flex;
+        /* écrase le display: none */
+        flex-direction: row;
+        gap: 47px;
+        position: static;
+        padding: 0;
+        background: none;
+    }
+
+    .jeton {
+        width: 60px;
+        height: 60px;
+    }
+
+    .jetons-coins {
+        margin-right: 20px;
+    }
+
+    header {
+        flex-direction: row;
+        gap: 47px;
+    }
+
+    .header-haut {
+        flex: 1;
+        gap: 0px;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo-header {
+        width: 5vw;
+    }
+
+    li a {
+        font-size: 1.5em;
+    }
+}
+
+/* Fin header */
+
+main {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    color: var(--texte);
+    background: radial-gradient(var(--fond-centre), var(--fond-bord));
+    padding-top: 20px;
+    gap: 20px;
+}
+
+h1 {
+    color: var(--or);
+}
+
+h2 {
+    margin-bottom: 5px;
+}
+
+.card-cartedispo {
+    width: 350px;
+    padding: 25px;
+    margin: auto;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.10), rgba(255, 255, 255, 0.03));
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-top-color: rgba(255, 255, 255, 0.35);
+    border-left-color: rgba(255, 255, 255, 0.35);
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+    text-align: left;
+}
+
+.card-cartedispo p:first-child {
+    font-size: 1.3em;
+}
+
+.ligne-cartes-debloquee {
+    color: var(--or);
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.Bibliotheque-card {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    text-align: left;
+}
+
+.famille {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+}
+
+.les-cartes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.les-cartes img:hover {
+    scale: 1.1;
+}
+
+img {
+    width: 46%;
+}
+
+@media screen and (min-width: 768px) {
+    .card-cartedispo {
+        margin-left: 30px;
+    }
+
+    .Bibliotheque-card {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        gap: 40px;
+        text-align: left;
+        padding: 20px;
+    }
+
+    .famille {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .les-cartes {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    img {
+        width: 200px;
+    }
+}
+
+footer {
+    background-color: var(--fond-bandeau);
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    padding-top: 40px;
+    color: var(--texte-footer);
+    font-size: 1.1em;
+}
+
+.footer-haut {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+    padding-bottom: 40px;
+    border-bottom: solid 2px var(--texte-footer);
+}
+
+.footer-bas {
+    padding-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+@media screen and (min-width:768px) {
+    .footer-haut {
+        flex-direction: row;
+        gap: 0;
+        justify-content: space-around;
+    }
+
+    .logo-footer {
+        width: 6%;
+    }
+
+    .footer-bas {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
